@@ -1,0 +1,25 @@
+city,project,scope,low_usd_per_sqft,typical_usd_per_sqft,high_usd_per_sqft,labor_share,labor_factor_vs_us,updated,method
+Fort Collins,bathroom,Minor update,99,124,148,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,bathroom,Partial remodel,148,222,297,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,bathroom,Full remodel,247,371,494,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,kitchen,Partial update,60,100,149,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,kitchen,Full remodel,149,199,249,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,kitchen,High-end remodel,249,299,348,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Greeley,bathroom,Minor update,99,123,148,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Greeley,bathroom,Partial remodel,148,222,296,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Greeley,bathroom,Full remodel,247,370,493,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Greeley,kitchen,Partial update,60,99,149,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/
+Greeley,kitchen,Full remodel,149,199,249,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/
+Greeley,kitchen,High-end remodel,249,298,348,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/
+Loveland,bathroom,Minor update,99,124,148,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Loveland,bathroom,Partial remodel,148,222,297,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Loveland,bathroom,Full remodel,247,371,494,0.5,0.977,2026-11-26,https://nocoindex.com/methodology/
+Loveland,kitchen,Partial update,60,100,149,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Loveland,kitchen,Full remodel,149,199,249,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Loveland,kitchen,High-end remodel,249,299,348,0.25,0.981,2026-11-26,https://nocoindex.com/methodology/
+Windsor,bathroom,Minor update,99,123,148,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Windsor,bathroom,Partial remodel,148,222,296,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Windsor,bathroom,Full remodel,247,370,493,0.5,0.972,2026-11-26,https://nocoindex.com/methodology/
+Windsor,kitchen,Partial update,60,99,149,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/
+Windsor,kitchen,Full remodel,149,199,249,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/
+Windsor,kitchen,High-end remodel,249,298,348,0.25,0.979,2026-11-26,https://nocoindex.com/methodology/

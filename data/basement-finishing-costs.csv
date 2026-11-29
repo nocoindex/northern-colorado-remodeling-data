@@ -1,0 +1,13 @@
+city,finish_level,low_usd_per_sqft,typical_usd_per_sqft,high_usd_per_sqft,labor_factor_vs_us,city_permit_fee_usd,updated,method
+Fort Collins,Basic,30,40,50,0.986,155,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,Standard,50,65,84,0.986,155,2026-11-26,https://nocoindex.com/methodology/
+Fort Collins,Premium,84,119,174,0.986,155,2026-11-26,https://nocoindex.com/methodology/
+Greeley,Basic,30,40,49,0.976,,2026-11-26,https://nocoindex.com/methodology/
+Greeley,Standard,49,64,84,0.976,,2026-11-26,https://nocoindex.com/methodology/
+Greeley,Premium,84,119,173,0.976,,2026-11-26,https://nocoindex.com/methodology/
+Loveland,Basic,30,40,50,0.986,,2026-11-26,https://nocoindex.com/methodology/
+Loveland,Standard,50,65,84,0.986,,2026-11-26,https://nocoindex.com/methodology/
+Loveland,Premium,84,119,174,0.986,,2026-11-26,https://nocoindex.com/methodology/
+Windsor,Basic,30,40,49,0.976,,2026-11-26,https://nocoindex.com/methodology/
+Windsor,Standard,49,64,84,0.976,,2026-11-26,https://nocoindex.com/methodology/
+Windsor,Premium,84,119,173,0.976,,2026-11-26,https://nocoindex.com/methodology/

@@ -1,0 +1,720 @@
+series,area,year,value,unit,n_sales,partial_year,source
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1978,43.49,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1979,49.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1980,52.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1981,53.6,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1982,53.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1983,60.07,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1984,61.47,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1985,63.59,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1986,65.36,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1987,65.26,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1988,65.32,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1989,66.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1990,67.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1991,70.31,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1992,74.42,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1993,81.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1994,95.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1995,102.48,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1996,108.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1997,112.97,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1998,118.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1999,126.64,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2000,139.97,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2001,152.7,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2002,162.03,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2003,166.77,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2004,172.4,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2005,178.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2006,180.35,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2007,181.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2008,179.2,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2009,177.77,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2010,174.44,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2011,173.82,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2012,177.38,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2013,187.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2014,202.21,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2015,223.51,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2016,247.92,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2017,272.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2018,292.02,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2019,304.51,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2020,315.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2021,355.27,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2022,416.62,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2023,428.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2024,440.28,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2025,446.94,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Greeley MSA (Weld County),1984,64.97,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1985,68.12,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1986,71.12,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1987,70.28,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1988,67.95,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1989,67.69,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1990,69.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1991,71.55,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1992,75.89,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1993,83.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1994,94.84,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1995,104.11,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1996,111.11,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1997,117.11,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1998,124.35,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),1999,131.49,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2000,141.16,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2001,155,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2002,165.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2003,170.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2004,173.8,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2005,178.6,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2006,177.65,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2007,171.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2008,161.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2009,159.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2010,153.44,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2011,151.81,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2012,155.16,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2013,165.36,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2014,183.47,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2015,205.08,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2016,228.29,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2017,252.41,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2018,277.01,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2019,292.2,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2020,304.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2021,345.83,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2022,397.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2023,405.29,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2024,415.32,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2025,422.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Colorado,1975,54.85,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1976,59.33,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1977,68.12,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1978,81.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1979,95.7,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1980,104.17,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1981,109.92,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1982,122.31,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1983,124.84,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1984,125.02,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1985,125.47,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1986,128.58,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1987,126.76,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1988,124.34,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1989,125.19,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1990,128.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1991,133.07,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1992,142.19,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1993,155.1,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1994,174.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1995,187.83,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1996,198.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1997,209.2,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1998,221.66,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,1999,241.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2000,269.13,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2001,294.26,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2002,308.89,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2003,316.87,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2004,328.03,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2005,344.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2006,354.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2007,359.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2008,355.82,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2009,350.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2010,338.68,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2011,328.02,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2012,332.76,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2013,352.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2014,380.45,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2015,420.91,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2016,464.47,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2017,506.43,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2018,548.79,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2019,575.89,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2020,603.79,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2021,695.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2022,806.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2023,816.57,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2024,838.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2025,849.36,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,United States,1975,60.84,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1976,65.22,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1977,73.04,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1978,83.22,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1979,94.93,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1980,102.66,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1981,107.21,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1982,108.39,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1983,116.22,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1984,121.44,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1985,127.64,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1986,136.4,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1987,145.22,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1988,153,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1989,161.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1990,166.13,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1991,169.29,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1992,174,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1993,178.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1994,182.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1995,188.12,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1996,194.61,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1997,201.12,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1998,211.42,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,1999,221.81,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2000,235.99,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2001,253.64,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2002,269.69,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2003,286.5,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2004,313.36,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2005,348.93,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2006,373.92,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2007,378.07,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2008,358.62,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2009,338.71,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2010,324.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2011,312.3,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2012,311.45,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2013,323.08,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2014,339.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2015,356.46,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2016,375.04,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2017,395.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2018,417.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2019,436.38,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2020,458.96,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2021,521.99,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2022,607.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2023,638.7,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2024,673.42,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2025,699.11,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi_county,Larimer County,1975,20.66,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1976,23.49,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1977,26.26,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1978,31.53,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1979,35.59,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1980,38.1,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1981,39.69,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1982,39.39,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1983,43.67,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1984,45.49,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1985,46.7,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1986,47.93,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1987,47.91,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1988,48.01,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1989,48.8,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1990,49.72,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1991,51.55,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1992,54.06,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1993,59.75,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1994,67.44,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1995,73.85,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1996,77.61,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1997,80.86,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1998,84.28,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,1999,89.02,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2000,100,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2001,108,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2002,114.02,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2003,115.38,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2004,119.2,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2005,123.45,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2006,124.77,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2007,125.3,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2008,124.03,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2009,122.54,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2010,119.62,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2011,119.2,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2012,121.15,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2013,127.22,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2014,138.66,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2015,152.03,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2016,169.2,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2017,185.41,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2018,198.51,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2019,207.13,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2020,210.57,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2021,232.76,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2022,274.06,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2023,284.36,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2024,293.63,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Larimer County,2025,294.42,index,,,FHFA county annual HPI ATNHPIUS08069A
+fhfa_hpi_county,Weld County,1975,22.36,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1976,24.74,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1977,29.77,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1978,33.26,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1979,37.27,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1980,40.99,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1981,39.85,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1982,44.8,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1983,46.19,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1984,46.83,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1985,50.05,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1986,51.4,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1987,51.61,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1988,49.05,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1989,49.43,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1990,50.42,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1991,51.46,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1992,54.89,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1993,60.73,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1994,66.99,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1995,74.75,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1996,79.08,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1997,83.58,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1998,87.81,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,1999,92.21,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2000,100,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2001,108.98,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2002,115.27,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2003,117.35,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2004,119.29,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2005,122.92,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2006,122.8,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2007,118.05,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2008,111.22,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2009,109.12,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2010,105.15,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2011,103.76,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2012,105.77,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2013,112.01,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2014,125.3,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2015,139.81,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2016,155.89,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2017,171.6,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2018,187.7,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2019,198.42,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2020,203.13,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2021,227.39,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2022,262.79,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2023,270.45,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2024,275.74,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_county,Weld County,2025,277.78,index,,,FHFA county annual HPI ATNHPIUS08123A
+fhfa_hpi_zip,80521 (Fort Collins),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2001,108.3,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2002,115.8,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2003,119.01,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2004,123.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2005,128.11,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2006,129.86,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2007,132.33,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2008,132.66,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2009,132.89,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2010,129.48,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2011,128.2,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2012,131.34,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2013,141.73,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2014,155.5,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2015,172.46,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2016,196.23,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2017,213.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2018,227.89,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2019,236.96,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2020,240.11,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2021,266.66,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2022,307.74,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2023,325.52,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2024,329.58,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80521 (Fort Collins),2025,341.11,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2001,107.09,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2002,114.15,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2003,116.37,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2004,120,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2005,125.17,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2006,128.4,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2007,129.89,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2008,128.58,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2009,127.48,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2010,123.87,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2011,125.72,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2012,126.36,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2013,135.25,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2014,148.39,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2015,162.66,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2016,179.16,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2017,196.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2018,210.17,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2019,217.49,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2020,220.09,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2021,236.89,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2022,283.24,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2023,303.36,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2024,311.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80524 (Fort Collins),2025,311.12,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2001,107.87,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2002,113.3,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2003,114.38,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2004,117.74,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2005,120.7,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2006,123.39,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2007,123.79,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2008,124.63,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2009,123.62,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2010,121.94,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2011,122.2,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2012,125,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2013,131.63,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2014,143.19,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2015,158.29,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2016,177.32,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2017,192.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2018,203.52,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2019,212.88,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2020,215.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2021,238.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2022,278.76,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2023,296.99,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2024,306.35,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80525 (Fort Collins),2025,302.72,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2001,107.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2002,113.72,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2003,114.81,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2004,119.29,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2005,122.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2006,123.67,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2007,123.57,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2008,122.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2009,123.2,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2010,122.36,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2011,122.12,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2012,124.46,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2013,130.86,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2014,142.78,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2015,158.23,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2016,178.39,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2017,193.01,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2018,202.97,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2019,211.52,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2020,216.96,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2021,237.98,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2022,284.25,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2023,300.88,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2024,305.92,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80526 (Fort Collins),2025,308.44,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2001,107.5,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2002,113.12,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2003,112.97,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2004,116.94,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2005,122.33,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2006,122.36,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2007,125.84,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2008,123.92,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2009,122.42,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2010,120.98,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2011,119.38,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2012,121.46,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2013,122.45,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2014,134.01,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2015,166.13,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2016,168.69,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2018,179.53,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2019,184.88,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2020,192.87,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2021,202.16,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2022,207.8,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80528 (Fort Collins),2024,244.19,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2001,108.92,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2002,115.06,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2003,116.05,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2004,118.49,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2005,123.86,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2006,123.73,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2007,121.99,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2008,117.96,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2009,116.51,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2010,113.27,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2011,111.59,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2012,114.94,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2013,118.82,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2014,129.57,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2015,143.67,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2016,161.51,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2017,180.78,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2018,195.6,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2019,205.23,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2020,210.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2021,230.98,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2022,274.58,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2023,278.57,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2024,291.3,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80537 (Loveland),2025,286.29,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2001,107.91,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2002,113.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2003,114.53,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2004,118.07,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2005,122.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2006,121.93,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2007,121.09,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2008,119.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2009,116.3,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2010,112.39,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2011,112.93,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2012,114.99,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2013,119.3,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2014,131.17,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2015,143,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2016,158.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2017,174.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2018,189.27,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2019,196.33,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2020,199.38,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2021,224.99,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2022,259.37,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2023,262.1,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2024,276.84,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80538 (Loveland),2025,277,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2001,110.76,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2002,117.02,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2003,118.62,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2004,121.34,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2005,127.45,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2006,126.79,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2007,125.86,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2008,124.7,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2009,121.7,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2010,117.28,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2011,117.29,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2012,120.36,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2013,124.15,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2014,138.68,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2015,151.38,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2016,167.08,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2017,180.53,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2018,191.31,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2019,198.51,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2020,202.76,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2021,224.56,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2022,265.47,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2023,278.38,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2024,281.67,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80550 (Windsor),2025,281.81,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2001,110.96,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2002,117.26,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2003,122.32,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2004,123.58,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2005,127.26,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2006,123.79,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2007,120.58,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2008,105.43,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2009,103.22,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2010,97.55,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2011,94.92,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2012,101.63,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2013,110.96,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2014,124.13,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2015,140.03,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2016,157,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2017,177.07,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2018,198.99,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2019,215.35,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2020,220.64,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2021,249.23,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2022,284.7,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2023,292.39,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2024,297.5,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80631 (Greeley),2025,297.67,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2000,100,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2001,107.52,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2002,113.7,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2003,115.41,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2004,118.49,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2005,121.42,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2006,121.24,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2007,116.24,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2008,109.2,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2009,107.57,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2010,102.51,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2011,100.79,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2012,102.29,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2013,108.9,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2014,122.51,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2015,134.95,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2016,150.59,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2017,167.84,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2018,184.01,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2019,193.75,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2020,198.15,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2021,222.41,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2022,254.46,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2023,260.65,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2024,266.77,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+fhfa_hpi_zip,80634 (Greeley),2025,266.64,index 2000=100,,,"FHFA ZIP5 annual HPI (developmental), updated 2026-03-31"
+acs5_median_home_value,Fort Collins,2010,241600,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2011,242300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2012,244900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2013,247800,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2014,253200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2015,265900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2016,285400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2017,308800,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2018,338100,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2019,367900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2020,398800,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2021,431300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2022,497400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2023,548400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Fort Collins,2024,577900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2010,172200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2011,168700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2012,166300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2013,166300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2014,168400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2015,173200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2016,183300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2017,201700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2018,221700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2019,247700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2020,274800,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2021,296300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2022,346400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2023,369600,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Greeley,2024,402500,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2010,214700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2011,212200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2012,210300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2013,210400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2014,218200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2015,224900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2016,237200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2017,256900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2018,286500,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2019,313900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2020,339500,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2021,359400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2022,426900,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2023,453100,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Loveland,2024,479000,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2010,253800,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2011,264200,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2012,258000,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2013,268300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2014,276400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2015,298300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2016,327000,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2017,348400,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2018,374700,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2019,406100,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2020,425300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2021,452000,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2022,533300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2023,562300,USD,,,Census ACS 5-year B25077_001E (period ending year)
+acs5_median_home_value,Windsor,2024,604000,USD,,,Census ACS 5-year B25077_001E (period ending year)
+median_sale_price,Greeley (Weld County),2010,145000,USD,1046,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2010,103,USD per above-grade sq ft,1046,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2011,140500,USD,991,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2011,101,USD per above-grade sq ft,991,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2012,152500,USD,801,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2012,111,USD per above-grade sq ft,801,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2013,166950,USD,696,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2013,124,USD per above-grade sq ft,696,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2014,200000,USD,1394,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2014,140,USD per above-grade sq ft,1394,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2015,220900,USD,1929,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2015,154,USD per above-grade sq ft,1929,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2016,249300,USD,1840,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2016,173,USD per above-grade sq ft,1840,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2017,271000,USD,1522,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2017,192,USD per above-grade sq ft,1522,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2018,300000,USD,1595,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2018,211,USD per above-grade sq ft,1595,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2019,315000,USD,1659,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2019,219,USD per above-grade sq ft,1659,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2020,332000,USD,1462,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2020,236,USD per above-grade sq ft,1462,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2021,380000,USD,1555,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2021,268,USD per above-grade sq ft,1555,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2022,442200,USD,1591,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2022,286,USD per above-grade sq ft,1591,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2023,420000,USD,994,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2023,294,USD per above-grade sq ft,994,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2024,430000,USD,1085,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2024,295,USD per above-grade sq ft,1085,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2025,440000,USD,1121,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2025,293,USD per above-grade sq ft,1121,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Greeley (Weld County),2026,435000,USD,971,yes,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Greeley (Weld County),2026,286,USD per above-grade sq ft,971,yes,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2010,231000,USD,314,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2010,140,USD per above-grade sq ft,314,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2011,225500,USD,334,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2011,134,USD per above-grade sq ft,334,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2012,242550,USD,420,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2012,134,USD per above-grade sq ft,420,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2013,262500,USD,309,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2013,149,USD per above-grade sq ft,309,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2014,297000,USD,354,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2014,169,USD per above-grade sq ft,354,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2015,333600,USD,488,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2015,184,USD per above-grade sq ft,488,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2016,328900,USD,768,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2016,186,USD per above-grade sq ft,768,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2017,370000,USD,763,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2017,203,USD per above-grade sq ft,763,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2018,395000,USD,848,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2018,222,USD per above-grade sq ft,848,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2019,395200,USD,1083,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2019,220,USD per above-grade sq ft,1083,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2020,439050,USD,1062,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2020,234,USD per above-grade sq ft,1062,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2021,507200,USD,1505,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2021,263,USD per above-grade sq ft,1505,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2022,575000,USD,797,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2022,305,USD per above-grade sq ft,797,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2023,565000,USD,614,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2023,309,USD per above-grade sq ft,614,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2024,570000,USD,704,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2024,301,USD per above-grade sq ft,704,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2025,582500,USD,778,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2025,304,USD per above-grade sq ft,778,no,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,Windsor (Weld County),2026,590000,USD,573,yes,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price_per_sqft,Windsor (Weld County),2026,306,USD per above-grade sq ft,573,yes,Weld County Assessor sales open data; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2015,335000,USD,948,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2015,193,USD per above-grade sq ft,948,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2016,375603,USD,1850,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2016,205,USD per above-grade sq ft,1850,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2017,390000,USD,1925,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2017,222,USD per above-grade sq ft,1925,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2018,414118,USD,2098,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2018,230,USD per above-grade sq ft,2098,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2019,426000,USD,2012,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2019,245,USD per above-grade sq ft,2012,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2020,450000,USD,2119,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2020,256,USD per above-grade sq ft,2119,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2021,525000,USD,2318,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2021,298,USD per above-grade sq ft,2318,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2022,601000,USD,1814,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2022,343,USD per above-grade sq ft,1814,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2023,620000,USD,1406,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2023,349,USD per above-grade sq ft,1406,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, qualified sales)",2024,616000,USD,556,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2024,346,USD per above-grade sq ft,556,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2015,295000,USD,662,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2015,184,USD per above-grade sq ft,662,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2016,320000,USD,1248,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2016,197,USD per above-grade sq ft,1248,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2017,345500,USD,1359,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2017,218,USD per above-grade sq ft,1359,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2018,355000,USD,1302,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2018,233,USD per above-grade sq ft,1302,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2019,371359,USD,1344,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2019,242,USD per above-grade sq ft,1344,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2020,391986,USD,1592,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2020,245,USD per above-grade sq ft,1592,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2021,448000,USD,1763,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2021,287,USD per above-grade sq ft,1763,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2022,535000,USD,1487,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2022,325,USD per above-grade sq ft,1487,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2023,525000,USD,1044,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2023,322,USD per above-grade sq ft,1044,no,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, qualified sales)",2024,525000,USD,342,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2024,334,USD per above-grade sq ft,342,yes,Larimer County Assessor qualified sales; NoCo Index analysis

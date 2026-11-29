@@ -1,0 +1,10 @@
+{
+  "title": "Northern Colorado Remodeling Data",
+  "upload_type": "dataset",
+  "description": "Open datasets on home remodeling costs, home values and building-material prices for Fort Collins, Greeley, Loveland and Windsor, Colorado, published by NoCo Index (https://nocoindex.com/data/): basement finishing and bathroom/kitchen remodel costs by city, hedonic estimates of what home features add to sale prices (Weld County sales, 2022-2026), home value history 1975-2026 (FHFA, Census, recorded sales) and U.S. remodeling price history 1913-2025 (BLS producer price indexes, construction wages, CPI-U). Each dataset has a data card with sources, method and limits.",
+  "creators": [{"name": "NoCo Index Research"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["remodeling costs", "basement finishing", "home values", "construction prices", "house price index", "Fort Collins", "Greeley", "Loveland", "Windsor", "Colorado"],
+  "related_identifiers": [{"identifier": "https://nocoindex.com/data/", "relation": "isDocumentedBy", "resource_type": "publication-other"}]
+}

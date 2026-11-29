@@ -1,5 +1,7 @@
 # Northern Colorado Remodeling Data (NoCo Index)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24655023.svg)](https://doi.org/10.5281/zenodo.24655023)
+
 Open datasets on home remodeling costs, home values and building-material prices for **Fort Collins, Greeley, Loveland and Windsor, Colorado**, published by [NoCo Index](https://nocoindex.com/), an independent publisher of sourced remodeling data. NoCo Index is not a contractor.
 
 Every figure comes from a public source (city fee schedules, county assessor sales, U.S. Census, Bureau of Labor Statistics, FHFA) or from a NoCo Index calculation described in the dataset card and on the [methodology page](https://nocoindex.com/methodology/).
@@ -22,7 +24,7 @@ The NoCo Index compilation, estimates and analyses are licensed under [Creative 
 
 ## How to cite
 
-> NoCo Index Research (2026). *Northern Colorado Remodeling Data*. https://nocoindex.com/data/
+> NoCo Index Research (2026). *Northern Colorado Remodeling Data* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24655023
 
 Each dataset card has its own citation. GitHub also shows a "Cite this repository" button based on [`CITATION.cff`](CITATION.cff).
 

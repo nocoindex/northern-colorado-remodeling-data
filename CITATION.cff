@@ -6,8 +6,8 @@ authors:
   - name: "NoCo Index Research"
     website: "https://nocoindex.com/about/#research"
     email: "data@nocoindex.com"
-date-released: 2026-11-29
-version: "2026.11.29"
+date-released: 2026-11-30
+version: "2026.11.30"
 doi: "10.5281/zenodo.24655023"
 license: CC-BY-4.0
 url: "https://nocoindex.com/data/"

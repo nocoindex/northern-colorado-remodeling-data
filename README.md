@@ -18,6 +18,7 @@ Every figure comes from a public source (city fee schedules, county assessor sal
 | [`data/housing-stock.csv`](data/housing-stock.csv) | Single-family housing stock from county assessor records (about 104,000 homes): size, year built, basements and their finish, bathrooms, styles, by city | 4 | [card](datasets/housing-stock.md) |
 | [`data/remodel-permits.csv`](data/remodel-permits.csv) | Remodel, basement and addition permit counts and declared values, 2018-2026: Loveland, Windsor, Greeley, Fort Collins, Larimer County | 265 | [card](datasets/remodel-permits.md) |
 | [`data/remodeling-incentives-2026.csv`](data/remodeling-incentives-2026.csv) | 47 federal, state, utility and local rebates, tax credits and loans for remodeling, with amounts, eligibility, status and source, checked 2026-11-30 | 47 | [card](datasets/remodeling-incentives-2026.md) |
+| [`data/store-prices-2026-11.csv`](data/store-prices-2026-11.csv) | Building material prices listed by Home Depot and Lowe's with the Fort Collins store selected (drywall, R-13 insulation, egress window wells, porcelain tile, vinyl plank, base cabinets), November 30, 2026 | 349 | [card](datasets/store-prices-2026-11.md) |
 
 The same files are published on [nocoindex.com/data](https://nocoindex.com/data/), with the pages that explain and chart them.
 

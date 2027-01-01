@@ -1,7 +1,7 @@
 series,area,year,value,unit,n_sales,partial_year,source
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1978,43.49,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1979,49.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1980,52.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1980,52.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1981,53.6,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1982,53.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1983,60.07,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
@@ -13,18 +13,18 @@ fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1988,65.32,"index 1995Q1=100
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1989,66.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1990,67.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1991,70.31,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1992,74.42,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1992,74.41,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1993,81.75,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1994,95.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1995,102.48,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1996,108.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1996,108.53,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1997,112.97,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1998,118.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),1999,126.64,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2000,139.97,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2001,152.7,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2002,162.03,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2003,166.77,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2003,166.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2004,172.4,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2005,178.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2006,180.35,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
@@ -35,8 +35,8 @@ fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2010,174.44,"index 1995Q1=10
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2011,173.82,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2012,177.38,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2013,187.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2014,202.21,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
-fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2015,223.51,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2014,202.22,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
+fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2015,223.5,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2016,247.92,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2017,272.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
 fhfa_hpi,Fort Collins-Loveland MSA (Larimer County),2018,292.02,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS22660Q"
@@ -67,7 +67,7 @@ fhfa_hpi,Greeley MSA (Weld County),2000,141.16,"index 1995Q1=100 (MSA) / 1980Q1=
 fhfa_hpi,Greeley MSA (Weld County),2001,155,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
 fhfa_hpi,Greeley MSA (Weld County),2002,165.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
 fhfa_hpi,Greeley MSA (Weld County),2003,170.06,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
-fhfa_hpi,Greeley MSA (Weld County),2004,173.8,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
+fhfa_hpi,Greeley MSA (Weld County),2004,173.81,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
 fhfa_hpi,Greeley MSA (Weld County),2005,178.6,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
 fhfa_hpi,Greeley MSA (Weld County),2006,177.65,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
 fhfa_hpi,Greeley MSA (Weld County),2007,171.78,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED ATNHPIUS24540Q"
@@ -137,7 +137,7 @@ fhfa_hpi,Colorado,2019,575.89,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",
 fhfa_hpi,Colorado,2020,603.79,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
 fhfa_hpi,Colorado,2021,695.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
 fhfa_hpi,Colorado,2022,806.54,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
-fhfa_hpi,Colorado,2023,816.57,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
+fhfa_hpi,Colorado,2023,816.58,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
 fhfa_hpi,Colorado,2024,838.23,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
 fhfa_hpi,Colorado,2025,849.36,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED COSTHPI"
 fhfa_hpi,United States,1975,60.84,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
@@ -178,16 +178,16 @@ fhfa_hpi,United States,2009,338.71,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, 
 fhfa_hpi,United States,2010,324.88,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2011,312.3,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2012,311.45,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
-fhfa_hpi,United States,2013,323.08,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
-fhfa_hpi,United States,2014,339.09,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2013,323.07,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2014,339.08,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2015,356.46,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
-fhfa_hpi,United States,2016,375.04,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2016,375.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2017,395.25,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2018,417.05,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2019,436.38,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2020,458.96,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2021,521.99,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
-fhfa_hpi,United States,2022,607.56,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
+fhfa_hpi,United States,2022,607.57,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2023,638.7,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2024,673.42,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
 fhfa_hpi,United States,2025,699.11,"index 1995Q1=100 (MSA) / 1980Q1=100 (state, US)",,,"FHFA all-transactions HPI (annual average of quarters), via FRED USSTHPI"
@@ -678,43 +678,105 @@ median_sale_price,Windsor (Weld County),2025,582500,USD,778,no,Weld County Asses
 median_sale_price_per_sqft,Windsor (Weld County),2025,304,USD per above-grade sq ft,778,no,Weld County Assessor sales open data; NoCo Index analysis
 median_sale_price,Windsor (Weld County),2026,590000,USD,573,yes,Weld County Assessor sales open data; NoCo Index analysis
 median_sale_price_per_sqft,Windsor (Weld County),2026,306,USD per above-grade sq ft,573,yes,Weld County Assessor sales open data; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2015,335000,USD,948,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2015,193,USD per above-grade sq ft,948,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2016,375603,USD,1850,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2016,205,USD per above-grade sq ft,1850,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2017,390000,USD,1925,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2017,222,USD per above-grade sq ft,1925,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2018,414118,USD,2098,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2018,230,USD per above-grade sq ft,2098,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2019,426000,USD,2012,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2019,245,USD per above-grade sq ft,2012,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2020,450000,USD,2119,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2020,256,USD per above-grade sq ft,2119,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2021,525000,USD,2318,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2021,298,USD per above-grade sq ft,2318,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2022,601000,USD,1814,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2022,343,USD per above-grade sq ft,1814,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2023,620000,USD,1406,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2023,349,USD per above-grade sq ft,1406,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Fort Collins (Larimer County, qualified sales)",2024,616000,USD,556,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Fort Collins (Larimer County, qualified sales)",2024,346,USD per above-grade sq ft,556,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2015,295000,USD,662,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2015,184,USD per above-grade sq ft,662,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2016,320000,USD,1248,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2016,197,USD per above-grade sq ft,1248,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2017,345500,USD,1359,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2017,218,USD per above-grade sq ft,1359,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2018,355000,USD,1302,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2018,233,USD per above-grade sq ft,1302,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2019,371359,USD,1344,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2019,242,USD per above-grade sq ft,1344,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2020,391986,USD,1592,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2020,245,USD per above-grade sq ft,1592,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2021,448000,USD,1763,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2021,287,USD per above-grade sq ft,1763,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2022,535000,USD,1487,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2022,325,USD per above-grade sq ft,1487,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2023,525000,USD,1044,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2023,322,USD per above-grade sq ft,1044,no,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price,"Loveland (Larimer County, qualified sales)",2024,525000,USD,342,yes,Larimer County Assessor qualified sales; NoCo Index analysis
-median_sale_price_per_sqft,"Loveland (Larimer County, qualified sales)",2024,334,USD per above-grade sq ft,342,yes,Larimer County Assessor qualified sales; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2015,333250,USD,2818,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2015,188,USD per above-grade sq ft,2818,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2016,372450,USD,2698,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2016,203,USD per above-grade sq ft,2698,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2017,390000,USD,2583,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2017,220,USD per above-grade sq ft,2583,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2018,413875,USD,2540,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2018,229,USD per above-grade sq ft,2540,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2019,430000,USD,2328,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2019,243,USD per above-grade sq ft,2328,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2020,450000,USD,2495,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2020,252,USD per above-grade sq ft,2495,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2021,520000,USD,2792,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2021,295,USD per above-grade sq ft,2792,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2022,602500,USD,2055,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2022,340,USD per above-grade sq ft,2055,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2023,615000,USD,1593,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2023,345,USD per above-grade sq ft,1593,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2024,610200,USD,1718,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2024,346,USD per above-grade sq ft,1718,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2025,619000,USD,1801,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2025,356,USD per above-grade sq ft,1801,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Fort Collins (Larimer County, recorded sales)",2026,625000,USD,1647,yes,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Fort Collins (Larimer County, recorded sales)",2026,353,USD per above-grade sq ft,1647,yes,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2015,276500,USD,1903,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2015,176,USD per above-grade sq ft,1903,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2016,312000,USD,1867,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2016,194,USD per above-grade sq ft,1867,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2017,342750,USD,1798,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2017,215,USD per above-grade sq ft,1798,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2018,352500,USD,1599,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2018,230,USD per above-grade sq ft,1599,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2019,371733,USD,1548,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2019,240,USD per above-grade sq ft,1548,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2020,392500,USD,1839,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2020,245,USD per above-grade sq ft,1839,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2021,445000,USD,2060,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2021,287,USD per above-grade sq ft,2060,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2022,534500,USD,1662,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2022,325,USD per above-grade sq ft,1662,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2023,520000,USD,1193,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2023,320,USD per above-grade sq ft,1193,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2024,524000,USD,1025,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2024,334,USD per above-grade sq ft,1025,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2025,520000,USD,1100,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2025,339,USD per above-grade sq ft,1100,no,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price,"Loveland (Larimer County, recorded sales)",2026,520800,USD,1058,yes,Larimer County Assessor sales records; NoCo Index analysis
+median_sale_price_per_sqft,"Loveland (Larimer County, recorded sales)",2026,333,USD per above-grade sq ft,1058,yes,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2010,160012,USD,1046,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2011,157273,USD,991,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2012,169608,USD,801,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2013,184949,USD,696,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2014,213438,USD,1394,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2015,233209,USD,1929,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2016,257896,USD,1840,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2017,282970,USD,1522,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2018,309185,USD,1595,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2019,323117,USD,1659,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2020,345391,USD,1462,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2021,389330,USD,1555,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2022,442616,USD,1591,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2023,426122,USD,994,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2024,440655,USD,1085,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Greeley (Weld County),2025,450453,USD,1121,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2010,265699,USD,314,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2011,253918,USD,334,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2012,255952,USD,420,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2013,285219,USD,309,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2014,311959,USD,354,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2015,350553,USD,488,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2016,354359,USD,768,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2017,393738,USD,763,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2018,417900,USD,848,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2019,426055,USD,1083,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2020,461603,USD,1062,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2021,535470,USD,1505,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2022,609015,USD,797,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2023,628701,USD,614,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2024,641601,USD,704,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,Windsor (Weld County),2025,669252,USD,778,no,Weld County Assessor sales open data; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2015,367916,USD,2818,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2016,404517,USD,2698,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2017,430833,USD,2583,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2018,455579,USD,2540,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2019,476423,USD,2328,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2020,512041,USD,2495,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2021,579165,USD,2792,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2022,665182,USD,2055,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2023,685138,USD,1593,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2024,691741,USD,1718,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Fort Collins (Larimer County, recorded sales)",2025,705431,USD,1801,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2015,302758,USD,1903,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2016,338067,USD,1867,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2017,377814,USD,1798,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2018,390854,USD,1599,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2019,412272,USD,1548,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2020,432585,USD,1839,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2021,498872,USD,2060,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2022,579673,USD,1662,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2023,575530,USD,1193,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2024,593923,USD,1025,no,Larimer County Assessor sales records; NoCo Index analysis
+mean_sale_price,"Loveland (Larimer County, recorded sales)",2025,601643,USD,1100,no,Larimer County Assessor sales records; NoCo Index analysis

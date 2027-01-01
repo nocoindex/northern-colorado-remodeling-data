@@ -16,7 +16,7 @@ WPUSI012011,Construction materials (all),composite,1960,33.2,"index (BLS base), 
 WPUSI012011,Construction materials (all),composite,1961,32.5,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
 WPUSI012011,Construction materials (all),composite,1962,32.5,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
 WPUSI012011,Construction materials (all),composite,1963,32.5,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
-WPUSI012011,Construction materials (all),composite,1964,32.8,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
+WPUSI012011,Construction materials (all),composite,1964,32.9,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
 WPUSI012011,Construction materials (all),composite,1965,33.2,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
 WPUSI012011,Construction materials (all),composite,1966,34.3,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
 WPUSI012011,Construction materials (all),composite,1967,34.7,"index (BLS base), annual average",BLS Producer Price Index WPUSI012011 via FRED
@@ -92,13 +92,13 @@ WPUIP2311001,Inputs to residential construction (goods),composite,1997,138.3,"in
 WPUIP2311001,Inputs to residential construction (goods),composite,1998,137.5,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,1999,141.2,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2000,141.9,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
-WPUIP2311001,Inputs to residential construction (goods),composite,2001,141.6,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
+WPUIP2311001,Inputs to residential construction (goods),composite,2001,141.7,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2002,141.1,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2003,143.9,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2004,153.3,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2005,162.6,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2006,173,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
-WPUIP2311001,Inputs to residential construction (goods),composite,2007,177.1,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
+WPUIP2311001,Inputs to residential construction (goods),composite,2007,177.2,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2008,186.9,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2009,185.2,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
 WPUIP2311001,Inputs to residential construction (goods),composite,2010,191.2,"index (BLS base), annual average",BLS Producer Price Index WPUIP2311001 via FRED
@@ -153,7 +153,7 @@ WPU081,Lumber,structure,1958,28.8,"index (BLS base), annual average",BLS Produce
 WPU081,Lumber,structure,1959,31,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
 WPU081,Lumber,structure,1960,29.7,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
 WPU081,Lumber,structure,1961,28.1,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
-WPU081,Lumber,structure,1962,28.6,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
+WPU081,Lumber,structure,1962,28.7,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
 WPU081,Lumber,structure,1963,29.4,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
 WPU081,Lumber,structure,1964,29.9,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
 WPU081,Lumber,structure,1965,30.3,"index (BLS base), annual average",BLS Producer Price Index WPU081 via FRED
@@ -242,10 +242,10 @@ WPU0811,Softwood lumber,structure,1968,37.5,"index (BLS base), annual average",B
 WPU0811,Softwood lumber,structure,1969,41.8,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1970,35.2,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1971,44,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
-WPU0811,Softwood lumber,structure,1972,52.2,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
+WPU0811,Softwood lumber,structure,1972,52.1,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1973,66.6,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1974,65.7,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
-WPU0811,Softwood lumber,structure,1975,62.3,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
+WPU0811,Softwood lumber,structure,1975,62.4,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1976,77.2,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1977,92.5,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1978,107.6,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
@@ -255,7 +255,7 @@ WPU0811,Softwood lumber,structure,1981,106.6,"index (BLS base), annual average",
 WPU0811,Softwood lumber,structure,1982,100,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1983,115,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1984,110,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
-WPU0811,Softwood lumber,structure,1985,107.3,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
+WPU0811,Softwood lumber,structure,1985,107.4,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1986,108.4,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1987,116.1,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,1988,120,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
@@ -296,7 +296,7 @@ WPU0811,Softwood lumber,structure,2022,384.9,"index (BLS base), annual average",
 WPU0811,Softwood lumber,structure,2023,264.4,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,2024,254.4,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
 WPU0811,Softwood lumber,structure,2025,264.9,"index (BLS base), annual average",BLS Producer Price Index WPU0811 via FRED
-WPU083,Plywood,structure,1947,47.1,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
+WPU083,Plywood,structure,1947,47.2,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1948,53.6,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1949,46.8,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1950,52.4,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
@@ -336,7 +336,7 @@ WPU083,Plywood,structure,1983,105.2,"index (BLS base), annual average",BLS Produ
 WPU083,Plywood,structure,1984,104.1,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1985,99.7,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1986,101.4,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
-WPU083,Plywood,structure,1987,102.6,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
+WPU083,Plywood,structure,1987,102.5,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1988,103.4,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1989,115.9,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
 WPU083,Plywood,structure,1990,114.2,"index (BLS base), annual average",BLS Producer Price Index WPU083 via FRED
@@ -435,7 +435,7 @@ WPU082,"Millwork (doors, trim, stairs)",structure,1982,100,"index (BLS base), an
 WPU082,"Millwork (doors, trim, stairs)",structure,1983,108.2,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
 WPU082,"Millwork (doors, trim, stairs)",structure,1984,110.1,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
 WPU082,"Millwork (doors, trim, stairs)",structure,1985,111.7,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
-WPU082,"Millwork (doors, trim, stairs)",structure,1986,113.7,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
+WPU082,"Millwork (doors, trim, stairs)",structure,1986,113.6,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
 WPU082,"Millwork (doors, trim, stairs)",structure,1987,117.7,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
 WPU082,"Millwork (doors, trim, stairs)",structure,1988,121.9,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
 WPU082,"Millwork (doors, trim, stairs)",structure,1989,127.3,"index (BLS base), annual average",BLS Producer Price Index WPU082 via FRED
@@ -604,7 +604,7 @@ WPU1017,Steel mill products,structure,2009,165.2,"index (BLS base), annual avera
 WPU1017,Steel mill products,structure,2010,191.7,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
 WPU1017,Steel mill products,structure,2011,216.2,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
 WPU1017,Steel mill products,structure,2012,208,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
-WPU1017,Steel mill products,structure,2013,194.9,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
+WPU1017,Steel mill products,structure,2013,195,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
 WPU1017,Steel mill products,structure,2014,200.2,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
 WPU1017,Steel mill products,structure,2015,177.1,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
 WPU1017,Steel mill products,structure,2016,167.8,"index (BLS base), annual average",BLS Producer Price Index WPU1017 via FRED
@@ -640,7 +640,7 @@ WPU137,Gypsum products (drywall),interior,1966,38.9,"index (BLS base), annual av
 WPU137,Gypsum products (drywall),interior,1967,39.1,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1968,40.4,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1969,40.4,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
-WPU137,Gypsum products (drywall),interior,1970,38.9,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
+WPU137,Gypsum products (drywall),interior,1970,39,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1971,42.7,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1972,44.8,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1973,47.2,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
@@ -664,7 +664,7 @@ WPU137,Gypsum products (drywall),interior,1990,105.2,"index (BLS base), annual a
 WPU137,Gypsum products (drywall),interior,1991,99.3,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1992,99.9,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1993,108.3,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
-WPU137,Gypsum products (drywall),interior,1994,136.1,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
+WPU137,Gypsum products (drywall),interior,1994,136,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1995,154.5,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1996,154,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
 WPU137,Gypsum products (drywall),interior,1997,170.8,"index (BLS base), annual average",BLS Producer Price Index WPU137 via FRED
@@ -790,7 +790,7 @@ PCU327993327993,Mineral wool insulation,interior,1994,116.4,"index (BLS base), a
 PCU327993327993,Mineral wool insulation,interior,1995,123.1,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
 PCU327993327993,Mineral wool insulation,interior,1996,122.8,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
 PCU327993327993,Mineral wool insulation,interior,1997,121.7,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
-PCU327993327993,Mineral wool insulation,interior,1998,123.7,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
+PCU327993327993,Mineral wool insulation,interior,1998,123.6,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
 PCU327993327993,Mineral wool insulation,interior,1999,135.4,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
 PCU327993327993,Mineral wool insulation,interior,2000,132,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
 PCU327993327993,Mineral wool insulation,interior,2001,131.1,"index (BLS base), annual average",BLS Producer Price Index PCU327993327993 via FRED
@@ -875,12 +875,12 @@ WPU0621,Prepared paint,interior,1988,112.2,"index (BLS base), annual average",BL
 WPU0621,Prepared paint,interior,1989,119.5,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1990,124.8,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1991,130,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
-WPU0621,Prepared paint,interior,1992,131.6,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
+WPU0621,Prepared paint,interior,1992,131.7,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1993,133.2,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1994,135.3,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1995,142.1,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1996,147.2,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
-WPU0621,Prepared paint,interior,1997,152.1,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
+WPU0621,Prepared paint,interior,1997,152,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1998,154.9,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,1999,157.4,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2000,160.8,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
@@ -896,7 +896,7 @@ WPU0621,Prepared paint,interior,2009,236.4,"index (BLS base), annual average",BL
 WPU0621,Prepared paint,interior,2010,237.1,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2011,248.1,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2012,270.3,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
-WPU0621,Prepared paint,interior,2013,273.6,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
+WPU0621,Prepared paint,interior,2013,273.7,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2014,276.3,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2015,273,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
 WPU0621,Prepared paint,interior,2016,271.6,"index (BLS base), annual average",BLS Producer Price Index WPU0621 via FRED
@@ -915,8 +915,8 @@ WPU123,Floor coverings,interior,1928,29.7,"index (BLS base), annual average",BLS
 WPU123,Floor coverings,interior,1929,29.7,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
 WPU123,Floor coverings,interior,1930,30,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
 WPU123,Floor coverings,interior,1931,25.4,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
-WPU123,Floor coverings,interior,1932,22.7,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
-WPU123,Floor coverings,interior,1933,23.5,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
+WPU123,Floor coverings,interior,1932,22.8,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
+WPU123,Floor coverings,interior,1933,23.6,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
 WPU123,Floor coverings,interior,1934,25.8,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
 WPU123,Floor coverings,interior,1935,26.2,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
 WPU123,Floor coverings,interior,1936,26.3,"index (BLS base), annual average",BLS Producer Price Index WPU123 via FRED
@@ -1019,7 +1019,7 @@ WPU1231,Carpets and rugs,interior,1953,69.8,"index (BLS base), annual average",B
 WPU1231,Carpets and rugs,interior,1954,67.7,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
 WPU1231,Carpets and rugs,interior,1955,69.6,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
 WPU1231,Carpets and rugs,interior,1956,71.4,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
-WPU1231,Carpets and rugs,interior,1957,73.2,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
+WPU1231,Carpets and rugs,interior,1957,73.1,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
 WPU1231,Carpets and rugs,interior,1958,68.7,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
 WPU1231,Carpets and rugs,interior,1959,69,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
 WPU1231,Carpets and rugs,interior,1960,70.3,"index (BLS base), annual average",BLS Producer Price Index WPU1231 via FRED
@@ -1094,8 +1094,8 @@ PCU327120327120,Clay building materials and ceramic tile,interior,2014,103.3,"in
 PCU327120327120,Clay building materials and ceramic tile,interior,2015,105.1,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
 PCU327120327120,Clay building materials and ceramic tile,interior,2016,106,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
 PCU327120327120,Clay building materials and ceramic tile,interior,2017,106.6,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
-PCU327120327120,Clay building materials and ceramic tile,interior,2018,109.6,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
-PCU327120327120,Clay building materials and ceramic tile,interior,2019,113.8,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
+PCU327120327120,Clay building materials and ceramic tile,interior,2018,109.5,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
+PCU327120327120,Clay building materials and ceramic tile,interior,2019,113.9,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
 PCU327120327120,Clay building materials and ceramic tile,interior,2020,115.6,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
 PCU327120327120,Clay building materials and ceramic tile,interior,2021,119.3,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
 PCU327120327120,Clay building materials and ceramic tile,interior,2022,131.6,"index (BLS base), annual average",BLS Producer Price Index PCU327120327120 via FRED
@@ -1223,7 +1223,7 @@ WPU1041,Builders' hardware,interior,2005,159.1,"index (BLS base), annual average
 WPU1041,Builders' hardware,interior,2006,164.5,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2007,171.1,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2008,182,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
-WPU1041,Builders' hardware,interior,2009,183.9,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
+WPU1041,Builders' hardware,interior,2009,184,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2010,184.9,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2011,192.3,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2012,195,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
@@ -1240,7 +1240,7 @@ WPU1041,Builders' hardware,interior,2022,281,"index (BLS base), annual average",
 WPU1041,Builders' hardware,interior,2023,288.2,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2024,285.2,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
 WPU1041,Builders' hardware,interior,2025,296.4,"index (BLS base), annual average",BLS Producer Price Index WPU1041 via FRED
-WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1947,19.5,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
+WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1947,19.6,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1948,19.7,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1949,18.7,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1950,19.4,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
@@ -1266,7 +1266,7 @@ WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1969,38.4,"index (
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1970,40.9,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1971,42.3,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1972,43.1,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
-WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1973,45.5,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
+WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1973,45.4,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1974,55,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1975,57.3,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1976,61.5,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
@@ -1296,7 +1296,7 @@ WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,1999,201.8,"index 
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2000,207.3,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2001,205.1,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2002,205.2,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
-WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2003,207.1,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
+WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2003,207,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2004,212.7,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2005,220.2,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2006,231.4,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
@@ -1321,7 +1321,7 @@ WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2024,401.4,"index 
 WPU1054,Plumbing fixture fittings and trim (faucets),plumbing,2025,424.1,"index (BLS base), annual average",BLS Producer Price Index WPU1054 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1926,26.2,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1927,23.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
-WPU105,Plumbing fixtures and fittings,plumbing,1928,23.9,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
+WPU105,Plumbing fixtures and fittings,plumbing,1928,23.8,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1929,22.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1930,21.4,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1931,20.1,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
@@ -1357,7 +1357,7 @@ WPU105,Plumbing fixtures and fittings,plumbing,1960,33.5,"index (BLS base), annu
 WPU105,Plumbing fixtures and fittings,plumbing,1961,33.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1962,32.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1963,32.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
-WPU105,Plumbing fixtures and fittings,plumbing,1964,32.7,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
+WPU105,Plumbing fixtures and fittings,plumbing,1964,32.8,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1965,33.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1966,35.2,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,1967,35.9,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
@@ -1404,7 +1404,7 @@ WPU105,Plumbing fixtures and fittings,plumbing,2007,220.5,"index (BLS base), ann
 WPU105,Plumbing fixtures and fittings,plumbing,2008,226.7,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2009,228.9,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2010,231.4,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
-WPU105,Plumbing fixtures and fittings,plumbing,2011,236.9,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
+WPU105,Plumbing fixtures and fittings,plumbing,2011,237,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2012,241.5,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2013,245.7,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2014,252.6,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
@@ -1412,7 +1412,7 @@ WPU105,Plumbing fixtures and fittings,plumbing,2015,257.1,"index (BLS base), ann
 WPU105,Plumbing fixtures and fittings,plumbing,2016,257.8,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2017,262.4,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2018,270.2,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
-WPU105,Plumbing fixtures and fittings,plumbing,2019,281.6,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
+WPU105,Plumbing fixtures and fittings,plumbing,2019,281.7,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2020,287.9,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2021,296,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
 WPU105,Plumbing fixtures and fittings,plumbing,2022,326.6,"index (BLS base), annual average",BLS Producer Price Index WPU105 via FRED
@@ -1425,7 +1425,7 @@ PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,1996,105.9,
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,1997,107.3,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,1998,107.4,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,1999,109.9,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
-PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,2000,112.1,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
+PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,2000,112,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,2001,117.5,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,2002,118.6,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
 PCU326191326191,"Plastic plumbing fixtures (tubs, showers)",plumbing,2003,119.1,"index (BLS base), annual average",BLS Producer Price Index PCU326191326191 via FRED
@@ -1534,7 +1534,7 @@ WPU1066,Domestic water heaters,plumbing,1970,47.2,"index (BLS base), annual aver
 WPU1066,Domestic water heaters,plumbing,1971,49.4,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
 WPU1066,Domestic water heaters,plumbing,1972,51.6,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
 WPU1066,Domestic water heaters,plumbing,1973,52.3,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
-WPU1066,Domestic water heaters,plumbing,1974,61,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
+WPU1066,Domestic water heaters,plumbing,1974,60.9,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
 WPU1066,Domestic water heaters,plumbing,1975,70.6,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
 WPU1066,Domestic water heaters,plumbing,1976,71.3,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
 WPU1066,Domestic water heaters,plumbing,1977,73.4,"index (BLS base), annual average",BLS Producer Price Index WPU1066 via FRED
@@ -1605,13 +1605,13 @@ WPU1026,Nonferrous wire and cable,electrical,1962,38.6,"index (BLS base), annual
 WPU1026,Nonferrous wire and cable,electrical,1963,38.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1964,40.1,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1965,44.1,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
-WPU1026,Nonferrous wire and cable,electrical,1966,47.7,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
+WPU1026,Nonferrous wire and cable,electrical,1966,47.6,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1967,49.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1968,49.3,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1969,52.9,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1970,62.6,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1971,57.2,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
-WPU1026,Nonferrous wire and cable,electrical,1972,57.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
+WPU1026,Nonferrous wire and cable,electrical,1972,57.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1973,61.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1974,84,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1975,75.2,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
@@ -1619,7 +1619,7 @@ WPU1026,Nonferrous wire and cable,electrical,1976,74.7,"index (BLS base), annual
 WPU1026,Nonferrous wire and cable,electrical,1977,77.1,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1978,76.7,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1979,92.1,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
-WPU1026,Nonferrous wire and cable,electrical,1980,107.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
+WPU1026,Nonferrous wire and cable,electrical,1980,107.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1981,102.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1982,100,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,1983,100.7,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
@@ -1642,7 +1642,7 @@ WPU1026,Nonferrous wire and cable,electrical,1999,135.6,"index (BLS base), annua
 WPU1026,Nonferrous wire and cable,electrical,2000,143.7,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,2001,140.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,2002,134.3,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
-WPU1026,Nonferrous wire and cable,electrical,2003,134.6,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
+WPU1026,Nonferrous wire and cable,electrical,2003,134.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,2004,152.5,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,2005,169.4,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
 WPU1026,Nonferrous wire and cable,electrical,2006,226.9,"index (BLS base), annual average",BLS Producer Price Index WPU1026 via FRED
@@ -1669,7 +1669,7 @@ PCU335931335931,"Wiring devices (outlets, switches)",electrical,1982,105.2,"inde
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1983,110.3,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1984,114.2,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1985,117.3,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
-PCU335931335931,"Wiring devices (outlets, switches)",electrical,1986,120.6,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
+PCU335931335931,"Wiring devices (outlets, switches)",electrical,1986,120.5,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1987,121.7,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1988,125.2,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
 PCU335931335931,"Wiring devices (outlets, switches)",electrical,1989,128.8,"index (BLS base), annual average",BLS Producer Price Index PCU335931335931 via FRED
@@ -1774,13 +1774,13 @@ PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2005,174.2,"index 
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2006,179.5,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2007,183.1,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2008,187.7,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
-PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2009,191.4,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
+PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2009,191.5,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2010,191.5,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2011,194.6,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2012,198.3,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2013,204.2,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2014,209.3,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
-PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2015,213.4,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
+PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2015,213.3,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2016,215.9,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2017,217.9,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
 PCU337110337110,Wood kitchen cabinets and countertops,kitchen,2018,220.5,"index (BLS base), annual average",BLS Producer Price Index PCU337110337110 via FRED
@@ -1855,7 +1855,7 @@ WPU1241,Major household appliances,kitchen,2007,100,"index (BLS base), annual av
 WPU1241,Major household appliances,kitchen,2008,102.2,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
 WPU1241,Major household appliances,kitchen,2009,106,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
 WPU1241,Major household appliances,kitchen,2010,105.2,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
-WPU1241,Major household appliances,kitchen,2011,106.5,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
+WPU1241,Major household appliances,kitchen,2011,106.4,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
 WPU1241,Major household appliances,kitchen,2012,112,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
 WPU1241,Major household appliances,kitchen,2013,111.6,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
 WPU1241,Major household appliances,kitchen,2014,111.7,"index (BLS base), annual average",BLS Producer Price Index WPU1241 via FRED
@@ -1913,7 +1913,7 @@ PCU332321332321,Metal windows and doors,openings,1955,35,"index (BLS base), annu
 PCU332321332321,Metal windows and doors,openings,1956,36.6,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
 PCU332321332321,Metal windows and doors,openings,1957,35.3,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
 PCU332321332321,Metal windows and doors,openings,1958,35.6,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
-PCU332321332321,Metal windows and doors,openings,1959,33.9,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
+PCU332321332321,Metal windows and doors,openings,1959,34,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
 PCU332321332321,Metal windows and doors,openings,1960,33.3,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
 PCU332321332321,Metal windows and doors,openings,1961,33.2,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
 PCU332321332321,Metal windows and doors,openings,1962,33,"index (BLS base), annual average",BLS Producer Price Index PCU332321332321 via FRED
@@ -2015,7 +2015,7 @@ WPU1361,Asphalt roofing and siding,exterior,1957,31.2,"index (BLS base), annual 
 WPU1361,Asphalt roofing and siding,exterior,1958,28.7,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
 WPU1361,Asphalt roofing and siding,exterior,1959,29.7,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
 WPU1361,Asphalt roofing and siding,exterior,1960,27.4,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
-WPU1361,Asphalt roofing and siding,exterior,1961,29.4,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
+WPU1361,Asphalt roofing and siding,exterior,1961,29.5,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
 WPU1361,Asphalt roofing and siding,exterior,1962,28.3,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
 WPU1361,Asphalt roofing and siding,exterior,1963,26.9,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
 WPU1361,Asphalt roofing and siding,exterior,1964,26.5,"index (BLS base), annual average",BLS Producer Price Index WPU1361 via FRED
@@ -2096,7 +2096,7 @@ PCU333415333415,Furnaces and air conditioners,hvac,1990,119,"index (BLS base), a
 PCU333415333415,Furnaces and air conditioners,hvac,1991,119.7,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
 PCU333415333415,Furnaces and air conditioners,hvac,1992,121.1,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
 PCU333415333415,Furnaces and air conditioners,hvac,1993,122.1,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
-PCU333415333415,Furnaces and air conditioners,hvac,1994,123.1,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
+PCU333415333415,Furnaces and air conditioners,hvac,1994,123,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
 PCU333415333415,Furnaces and air conditioners,hvac,1995,126,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
 PCU333415333415,Furnaces and air conditioners,hvac,1996,128.2,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
 PCU333415333415,Furnaces and air conditioners,hvac,1997,129.2,"index (BLS base), annual average",BLS Producer Price Index PCU333415333415 via FRED
@@ -2131,7 +2131,7 @@ PCU333415333415,Furnaces and air conditioners,hvac,2025,307.6,"index (BLS base),
 WPU106,Heating equipment,hvac,1947,35.8,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1948,38,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1949,38.9,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
-WPU106,Heating equipment,hvac,1950,39.5,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
+WPU106,Heating equipment,hvac,1950,39.4,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1951,43,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1952,42.7,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1953,43.1,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
@@ -2158,7 +2158,7 @@ WPU106,Heating equipment,hvac,1973,50.8,"index (BLS base), annual average",BLS P
 WPU106,Heating equipment,hvac,1974,56.9,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1975,63.5,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1976,66.6,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
-WPU106,Heating equipment,hvac,1977,69.7,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
+WPU106,Heating equipment,hvac,1977,69.8,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1978,73.5,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1979,78.9,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
 WPU106,Heating equipment,hvac,1980,87,"index (BLS base), annual average",BLS Producer Price Index WPU106 via FRED
@@ -2214,13 +2214,13 @@ CIU2022300000000I,Employment Cost Index: construction wages and salaries (privat
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2005,98.75,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2006,102.3,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2007,106.42,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
-CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2008,110.18,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
+CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2008,110.17,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2009,111.55,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2010,112.45,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2011,113.4,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2012,114.75,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2013,116.72,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
-CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2014,118.43,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
+CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2014,118.42,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2015,121.2,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2016,124.05,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
 CIU2022300000000I,Employment Cost Index: construction wages and salaries (private),labor,2017,127.3,"index Dec 2005=100, annual average",BLS CIU2022300000000I via FRED
@@ -2323,7 +2323,7 @@ noco_project_basement,NoCo Index basement project cost index (labor share 0.5; m
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2011,0.6372,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2012,0.6551,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2013,0.6751,index 2025=1,NoCo Index estimate from BLS PPI and ECI
-noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2014,0.6905,index 2025=1,NoCo Index estimate from BLS PPI and ECI
+noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2014,0.6904,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2015,0.6952,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2016,0.704,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_basement,NoCo Index basement project cost index (labor share 0.5; materials: WPU081 WPU0811 WPU083 WPU082 WPU137 WPU1392 PCU327993327993 WPU0621 WPU123 WPU1231 WPU0721 WPU1026 PCU335931335931 PCU321911321911 PCU332321332321),project,2017,0.726,index 2025=1,NoCo Index estimate from BLS PPI and ECI
@@ -2355,7 +2355,7 @@ noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; ma
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2015,0.7059,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2016,0.7074,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2017,0.7242,index 2025=1,NoCo Index estimate from BLS PPI and ECI
-noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2018,0.7523,index 2025=1,NoCo Index estimate from BLS PPI and ECI
+noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2018,0.7522,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2019,0.7639,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2020,0.7835,index 2025=1,NoCo Index estimate from BLS PPI and ECI
 noco_project_kitchen,NoCo Index kitchen project cost index (labor share 0.25; materials: WPU083 WPU082 WPU137 WPU0621 WPU123 PCU327120327120 WPU1041 WPU1054 WPU105 WPU1026 PCU335931335931 PCU337110337110 WPU1241),project,2021,0.8554,index 2025=1,NoCo Index estimate from BLS PPI and ECI
@@ -2367,7 +2367,7 @@ CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1913,9.88,"index 1982-84=100
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1914,10.02,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1915,10.11,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1916,10.88,"index 1982-84=100, annual average",BLS via FRED
-CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1917,12.82,"index 1982-84=100, annual average",BLS via FRED
+CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1917,12.83,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1918,15.04,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1919,17.33,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1920,20.04,"index 1982-84=100, annual average",BLS via FRED
@@ -2385,13 +2385,13 @@ CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1931,15.21,"index 1982-84=10
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1932,13.64,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1933,12.93,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1934,13.38,"index 1982-84=100, annual average",BLS via FRED
-CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1935,13.73,"index 1982-84=100, annual average",BLS via FRED
+CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1935,13.72,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1936,13.87,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1937,14.38,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1938,14.09,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1939,13.91,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1940,14.01,"index 1982-84=100, annual average",BLS via FRED
-CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1941,14.73,"index 1982-84=100, annual average",BLS via FRED
+CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1941,14.72,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1942,16.33,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1943,17.31,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1944,17.59,"index 1982-84=100, annual average",BLS via FRED
@@ -2410,7 +2410,7 @@ CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1956,27.18,"index 1982-84=10
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1957,28.09,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1958,28.86,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1959,29.15,"index 1982-84=100, annual average",BLS via FRED
-CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1960,29.58,"index 1982-84=100, annual average",BLS via FRED
+CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1960,29.57,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1961,29.89,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1962,30.25,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1963,30.62,"index 1982-84=100, annual average",BLS via FRED
@@ -2444,7 +2444,7 @@ CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1990,130.66,"index 1982-84=1
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1991,136.19,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1992,140.32,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1993,144.46,"index 1982-84=100, annual average",BLS via FRED
-CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1994,148.23,"index 1982-84=100, annual average",BLS via FRED
+CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1994,148.22,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1995,152.38,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1996,156.85,"index 1982-84=100, annual average",BLS via FRED
 CPIAUCNS,"CPI-U, U.S. city average",consumer prices,1997,160.52,"index 1982-84=100, annual average",BLS via FRED
